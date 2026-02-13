@@ -103,3 +103,5 @@ npm run typecheck   # tsc --noEmit
 ```
 
 `example-usage.ts`의 `@ts-expect-error` 주석이 전부 유효한지 확인된다.
+
+구현 기록 : https://donghyk2.tistory.com/189
